@@ -63,6 +63,7 @@ Tools for exploring and publishing SQLite data in the browser.
 ## Forks and Related Projects
 
 - [libSQL](https://github.com/tursodatabase/libsql) - Open contribution fork of SQLite.
+- [OneLite](https://github.com/recursive-ai-oss/onelite-csharp) - Embedded SQL database written in C# that reads and writes SQLite files, with no native library.
 
 ## Official Resources
 
